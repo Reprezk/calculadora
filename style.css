@@ -1,0 +1,78 @@
+*¨{
+    box-sizing: border-box;
+    margin: 0;
+}
+
+.calculator {
+    background-color: antiquewhite;
+    padding: 20px;
+    max-width: 400px;
+    margin: 0 auto;
+    border: solid 1px #ebb68b;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+    border-radius: 5px;
+    margin-top: 40px;
+}
+
+#result {
+    width: 100%;
+    padding: 10px;
+    font-size: 24px;
+    border: none;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3)inset;
+    border-radius: 5px;
+}
+
+.buttons{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 10px;
+    margin-top: 20px;
+}
+
+button{
+    padding: 10px;
+    font-size: 24px;
+    border: none;
+    box-shadow: 0 2px rgba(0, 0, 0, 0.3);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: backgroup-color 0,3s ease;
+}
+
+button:hover{
+    background-color: #ebb68b;
+
+}
+
+.clear{
+    background-color: brown;
+    color: blue;
+
+}
+
+.numer, .decimal{
+    background-color: aliceblue;
+    color: blue;  
+}
+
+.operator {
+    background-color: #cc4d93;
+    color: darkmagenta;
+}
+
+.equals{
+    background-color: aquamarine;
+    grid-row: span 3;
+    color: cornsilk;
+}
+
+
+
+
+
+/* es un lenguaje utilizado para describir la presentacion o estilo de un documento html  */
+/* establecer diseños
+estilos de texto
+colores fondos  */
+
